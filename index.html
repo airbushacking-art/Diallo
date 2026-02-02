@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visitez le Sénégal - Tourisme</title>
+  <meta name="description" content="Guide des sites touristiques du Sénégal : Gorée, Lac Rose, Sine-Saloum, Saint-Louis, Niokolo-Koba. Tours, photos, contact et réservations." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{--green:#0a7a3a;--dark:#0b1320;--muted:#667085;--accent:#f6f5f3}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:#fff;color:#111}
+    header{background:linear-gradient(90deg, rgba(10,122,58,0.95), rgba(6,95,45,0.95)); color:#fff; padding:18px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .nav{display:flex;gap:12px;align-items:center}
+    .brand{font-weight:700;font-size:20px}
+    .nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px}
+    .nav a:hover{background:rgba(255,255,255,0.08)}
+    .hero{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:40px 0}
+    .hero-left{max-width:620px}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{color:rgba(255,255,255,0.92);margin:0 0 18px}
+    .btn{background:var(--accent);color:var(--dark);padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    main{padding:30px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(10,20,40,0.06);background:#fff}
+    .card img{width:100%;height:160px;object-fit:cover;display:block}
+    .card-body{padding:14px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    section h2{margin-top:4px}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    .tab{padding:8px 12px;border-radius:8px;border:1px solid #e6e9ee;background:#fff;cursor:pointer}
+    .tab.active{background:var(--green);color:#fff;border-color:transparent}
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    /* Footer */
+    footer{background:#0f1724;color:#cbd5e1;padding:24px 0;margin-top:24px}
+    .contact-form{display:grid;gap:8px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #d1d5db}
+    .flex{display:flex;gap:12px}
+    @media (max-width:720px){.hero{flex-direction:column;text-align:center}.hero-left{max-width:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Visitez le Sénégal</div>
+      <nav style="margin-left:auto;display:flex;gap:8px;align-items:center">
+        <a href="#home">Accueil</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#tours">Nos Voyages</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>Découvrez les merveilles du Sénégal</h1>
+        <p>Des îles historiques aux parcs nationaux, nous mettons en avant les meilleurs circuits, activités et photos pour inspirer votre prochain voyage au Sénégal.</p>
+        <a class="btn" href="#destinations">Voir les destinations</a>
+      </div>
+      <div style="max-width:420px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(10,20,40,0.15)">
+        <img src="Mbour.jpg" alt="Dakar skyline" style="width:100%;height:260px;object-fit:cover;display:block">
+      </div>
+    </section>
+
+    <section id="destinations">
+      <h2>Destinations phares</h2>
+      <div class="tabs" role="tablist" aria-label="Filtre destinations">
+        <button class="tab active" data-filter="all">Tous</button>
+        <button class="tab" data-filter="history">Histoire & Culture</button>
+        <button class="tab" data-filter="nature">Nature & Plages</button>
+        <button class="tab" data-filter="safari">Safari & Parcs</button>
+      </div>
+
+      <div class="grid" id="cards">
+        <article class="card" data-category="history">
+          <img src="Goree.jpg" alt="Île de Gorée">
+          <div class="card-body">
+            <h3>Île de Gorée</h3>
+            <p>Patrimoine mondial (UNESCO) : musées, ruelles colorées, la Maison des Esclaves et l'histoire qui marque.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="nature">
+          <img src="Excursion-au-lac-Rose-du-Senegal.jpeg" alt="Lac Rose">
+          <div class="card-body">
+            <h3>Lac Rose (Retba)</h3>
+            <p>Connu pour ses eaux roses dues à une forte salinité — un paysage unique à proximité de Dakar.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="nature">
+          <img src="caption.jpg" alt="Sine Saloum">
+          <div class="card-body">
+            <h3>Delta du Sine-Saloum</h3>
+            <p>Delta de mangroves idéal pour l'écotourisme, balades en pirogue et observation d'oiseaux.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="history">
+          <img src="Saintlouis_ile_pecheur.jpg" alt="Saint-Louis">
+          <div class="card-body">
+            <h3>Saint-Louis</h3>
+            <p>Anciens quartiers coloniaux, festivals culturels et architecture classée par l'UNESCO.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="safari">
+          <img src="Parc.webp" alt="Niokolo Koba">
+          <div class="card-body">
+            <h3>Parc National Niokolo-Koba</h3>
+            <p>Grande réserve naturelle, faune sauvage (éléphants, lions, hippos) et safaris responsables.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="tours" style="margin-top:28px">
+      <h2>Nos voyages & activités</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="rue-ile-goree.jpg" alt="Excursion Gorée">
+          <div class="card-body">
+            <h3>Excursion d'une journée à Gorée</h3>
+            <p>Traversée en bateau depuis Dakar, visite guidée de l'île et déjeuner de fruits de mer.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="mangrove.jpg" alt="Tour Sine Saloum">
+          <div class="card-body">
+            <h3>Safari mangrove & lodges au Sine-Saloum</h3>
+            <p>Excursions en pirogue, observation d'oiseaux et nuit écologique en bungalow.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Casa.jpg" alt="Parc Niokolo">
+          <div class="card-body">
+            <h3>Safaris guidés à Niokolo-Koba</h3>
+            <p>Découverte de la faune avec guides locaux expérimentés, circuits responsables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="margin-top:28px">
+      <h2>Galerie</h2>
+      <div class="gallery" id="galleryGrid">
+        <!-- exemples d'images; remplacez par vos propres photos dans /assets -->
+        <img src="Dakar_edited-1_.jpg" alt="Dakar">
+        <img src="Excursion-au-lac-Rose-du-Senegal.jpeg" alt="Lac Rose">
+        <img src="Goree.jpg" alt="Gorée">
+        <img src="caption.jpg" alt="Sine Saloum">
+        <img src="Saintlouis_ile_pecheur.jpg" alt="Saint-Louis">
+        <img src="Parc.webp" alt="Niokolo-Koba">
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact & Réservations</h2>
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:18px">
+        <div>
+          <p>Remplissez le formulaire ci-dessous pour nous envoyer une demande de voyage ou pour proposer une photo à ajouter à la galerie.</p>
+          <form id="contactForm" class="contact-form" onsubmit="submitForm(event)">
+            <input id="name" placeholder="Nom complet" required />
+            <input id="email" type="email" placeholder="Email" required />
+            <select id="subject"><option>Réserver un voyage</option><option>Demande d'information</option><option>Proposer une photo</option></select>
+            <textarea id="message" rows="6" placeholder="Votre message"></textarea>
+            <div class="flex"><button class="btn" type="submit">Envoyer</button><button type="button" class="tab" onclick="resetForm()">Réinitialiser</button></div>
+          </form>
+        </div>
+        <aside style="padding:14px;border-radius:12px;background:#f8fafb;border:1px solid #eef2f7">
+          <h3 style="margin-top:0">Informations</h3>
+          <p style="margin:0 0 8px">Téléphone: +221 77 000 00 00</p>
+          <p style="margin:0 0 8px">Email: contact@visitezsenegal.sn</p>
+          <p style="margin:0;color:var(--muted)">Astuce : pour héberger sur Hostinger, uploadez ce fichier dans le dossier public_html ou utilisez leur "File Manager".</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>© <span id="year"></span> Visitez le Sénégal — Promouvoir le tourisme local</div>
+      <div style="color:#94a3b8">Suivez-nous: Instagram / Facebook / X</div>
+    </div>
+  </footer>
+
+  <script>
+    // année dynamique
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tabs filter
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('#cards .card').forEach(card => {
+          if(f==='all' || card.dataset.category===f) card.style.display='block'; else card.style.display='none';
+        });
+      });
+    });
+
+    // Simple contact form (local only)
+    function submitForm(e){
+      e.preventDefault();
+      const data = {name:el('name').value, email:el('email').value, subject:el('subject').value, message:el('message').value, date:new Date().toISOString()};
+      // sauvegarde localStorage (remplacez par une requête serveur pour production)
+      const db = JSON.parse(localStorage.getItem('contacts')||'[]'); db.push(data); localStorage.setItem('contacts', JSON.stringify(db));
+      alert('Merci — votre demande a été enregistrée');
+      resetForm();
+    }
+    function resetForm(){ document.getElementById('contactForm').reset(); }
+    function el(id){return document.getElementById(id)}
+
+    // Lightbox basique pour la galerie
+    document.getElementById('galleryGrid').addEventListener('click', e=>{
+      if(e.target.tagName!=='IMG') return;
+      const src = e.target.src; const alt = e.target.alt||'';
+      const overlay = document.createElement('div'); overlay.style.position='fixed'; overlay.style.inset=0; overlay.style.background='rgba(0,0,0,0.8)'; overlay.style.display='flex'; overlay.style.alignItems='center'; overlay.style.justifyContent='center'; overlay.style.zIndex=9999;
+      const img = document.createElement('img'); img.src = src; img.alt = alt; img.style.maxWidth='90%'; img.style.maxHeight='90%'; img.style.borderRadius='8px'; overlay.appendChild(img);
+      overlay.addEventListener('click', ()=>overlay.remove()); document.body.appendChild(overlay);
+    });
+
+    // Progressive enhancement: lazy load images
+    if('loading' in HTMLImageElement.prototype){ document.querySelectorAll('img').forEach(img=>img.loading='lazy'); }
+  </script>
+</body>
+</html>
